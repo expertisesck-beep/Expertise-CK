@@ -48,6 +48,12 @@
  "blogPost": [
   {
    "@type": "BlogPosting",
+   "headline": "État des lieux à Bruxelles : les règles à connaître",
+   "url": "https://expertiseck.be/conseils/etat-des-lieux-bruxelles-regles/",
+   "datePublished": "2026-12-03"
+  },
+  {
+   "@type": "BlogPosting",
    "headline": "État des lieux d'entrée : la règle du premier mois",
    "url": "https://expertiseck.be/conseils/etat-des-lieux-entree-premier-mois/",
    "datePublished": "2026-11-20"
@@ -262,6 +268,33 @@ a.lang-btn:hover{text-decoration:none}
 @media (max-width:900px){.zones{grid-template-columns:1fr}}
 @media (max-width:760px){.zone{padding:28px;border-radius:24px}}
 
+/* mobile menu + call button */
+.call-btn,.menu-btn{display:none}
+@media (max-width:760px){
+  .topbar-inner{gap:8px}
+  .logo{margin-right:auto}
+  .call-btn{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 13px;border-radius:980px;background:var(--accent);color:#fff;font-size:13px;font-weight:600;white-space:nowrap}
+  .call-btn:hover{background:var(--accent-hover);text-decoration:none}
+  .call-btn svg{width:14px;height:14px;flex:none}
+  .menu-btn{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;margin-right:-8px;padding:0;border:0;border-radius:8px;background:transparent;color:var(--ink);cursor:pointer}
+  .menu-btn .bars,.menu-btn .bars::before,.menu-btn .bars::after{display:block;width:18px;height:2px;border-radius:2px;background:currentColor;transition:transform .2s,background .2s}
+  .menu-btn .bars{position:relative}
+  .menu-btn .bars::before,.menu-btn .bars::after{content:"";position:absolute;left:0}
+  .menu-btn .bars::before{top:-6px}
+  .menu-btn .bars::after{top:6px}
+  .topbar.open .menu-btn .bars{background:transparent}
+  .topbar.open .menu-btn .bars::before{transform:translateY(6px) rotate(45deg)}
+  .topbar.open .menu-btn .bars::after{transform:translateY(-6px) rotate(-45deg)}
+  .topbar.open .nav-links{display:flex;flex-direction:column;gap:0;position:absolute;left:0;right:0;top:100%;padding:4px 16px 12px;background:#fff;border-bottom:1px solid rgba(0,0,0,0.08);box-shadow:0 12px 24px rgba(0,0,0,0.06)}
+  .topbar.open .nav-links a{display:block;padding:14px 0;font-size:17px;color:var(--ink);border-bottom:1px solid var(--line2)}
+  .topbar.open .nav-links a:last-child{border-bottom:0}
+}
+@media (max-width:360px){
+  .call-btn{padding:0 11px}
+  .call-btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+}
+@media (max-width:400px){h1,h2,h3{overflow-wrap:break-word;-webkit-hyphens:auto;hyphens:auto}}
+
 
 /* pages locales */
 .loc-hero{padding:clamp(70px,9vw,110px) 0 clamp(30px,4vw,48px)}
@@ -314,33 +347,6 @@ a.lang-btn:hover{text-decoration:none}
 .art-card p{margin-top:12px;font-size:16px;line-height:1.55;color:var(--muted);flex:1}
 .art-card a.more{margin-top:18px;font-size:16px;color:var(--link)}
 @media (max-width:760px){.art-cols,.art-list{grid-template-columns:1fr}.art p,.art li{font-size:17px}.art-box,.art-cols>div,.art-card{padding:24px}}
-
-/* mobile menu + call button */
-.call-btn,.menu-btn{display:none}
-@media (max-width:760px){
-  .topbar-inner{gap:8px}
-  .logo{margin-right:auto}
-  .call-btn{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 13px;border-radius:980px;background:var(--accent);color:#fff;font-size:13px;font-weight:600;white-space:nowrap}
-  .call-btn:hover{background:var(--accent-hover);text-decoration:none}
-  .call-btn svg{width:14px;height:14px;flex:none}
-  .menu-btn{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;margin-right:-8px;padding:0;border:0;border-radius:8px;background:transparent;color:var(--ink);cursor:pointer}
-  .menu-btn .bars,.menu-btn .bars::before,.menu-btn .bars::after{display:block;width:18px;height:2px;border-radius:2px;background:currentColor;transition:transform .2s,background .2s}
-  .menu-btn .bars{position:relative}
-  .menu-btn .bars::before,.menu-btn .bars::after{content:"";position:absolute;left:0}
-  .menu-btn .bars::before{top:-6px}
-  .menu-btn .bars::after{top:6px}
-  .topbar.open .menu-btn .bars{background:transparent}
-  .topbar.open .menu-btn .bars::before{transform:translateY(6px) rotate(45deg)}
-  .topbar.open .menu-btn .bars::after{transform:translateY(-6px) rotate(-45deg)}
-  .topbar.open .nav-links{display:flex;flex-direction:column;gap:0;position:absolute;left:0;right:0;top:100%;padding:4px 16px 12px;background:#fff;border-bottom:1px solid rgba(0,0,0,0.08);box-shadow:0 12px 24px rgba(0,0,0,0.06)}
-  .topbar.open .nav-links a{display:block;padding:14px 0;font-size:17px;color:var(--ink);border-bottom:1px solid var(--line2)}
-  .topbar.open .nav-links a:last-child{border-bottom:0}
-}
-@media (max-width:360px){
-  .call-btn{padding:0 11px}
-  .call-btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-}
-@media (max-width:400px){h1,h2,h3{overflow-wrap:break-word;-webkit-hyphens:auto;hyphens:auto}}
 </style>
 </head>
 <body>
@@ -348,7 +354,7 @@ a.lang-btn:hover{text-decoration:none}
 <main>
 <div class="wrap">
 <section class="loc-hero"><h1 class="h2" style="margin-bottom:0">Conseils.</h1><p class="lead">Des réponses claires, vérifiées dans les textes, pour bailleurs, locataires et propriétaires.</p></section>
-<section class="loc-sec"><div class="art-list"><div class="art-card"><h2><a href="/conseils/etat-des-lieux-entree-premier-mois/" style="color:inherit">État des lieux d'entrée&nbsp;: la règle du premier mois</a></h2><p>Un mois. C'est le délai prévu en Flandre pour faire l'état des lieux d'entrée. Un litige sur des dégâts locatifs se gagne ou se perd souvent dès ce moment-là.</p><a class="more" href="/conseils/etat-des-lieux-entree-premier-mois/">Lire l’article</a></div><div class="art-card"><h2><a href="/conseils/garantie-locative-flandre/" style="color:inherit">Garantie locative&nbsp;: 3 mois, deux signatures, un an</a></h2><p>Une garantie locative ne se libère pas toute seule. Il faut deux signatures, ou un jugement. Trois chiffres à connaître pour les baux signés en Flandre depuis 2019.</p><a class="more" href="/conseils/garantie-locative-flandre/">Lire l’article</a></div><div class="art-card"><h2><a href="/conseils/usure-normale-degat-locatif/" style="color:inherit">Usure normale ou dégât locatif&nbsp;?</a></h2><p>La différence peut représenter des centaines d'euros sur la garantie locative. Voici la règle, et huit exemples concrets.</p><a class="more" href="/conseils/usure-normale-degat-locatif/">Lire l’article</a></div><div class="art-card"><h2><a href="/conseils/prix-demande-valeur-venale/" style="color:inherit">Prix demandé ou valeur&nbsp;: ce qu'un expert regarde vraiment</a></h2><p>Le prix demandé pour un bien est un choix du vendeur. Sa valeur, c'est autre chose.</p><a class="more" href="/conseils/prix-demande-valeur-venale/">Lire l’article</a></div></div></section>
+<section class="loc-sec"><div class="art-list"><div class="art-card"><h2><a href="/conseils/etat-des-lieux-bruxelles-regles/" style="color:inherit">État des lieux à Bruxelles&nbsp;: les règles à connaître</a></h2><p>À Bruxelles, l'état des lieux d'entrée est obligatoire, et le délai est court&nbsp;: le premier mois d'occupation. Voici ce que prévoit le Code bruxellois du logement, de l'entrée à la remise des clés.</p><a class="more" href="/conseils/etat-des-lieux-bruxelles-regles/">Lire l’article</a></div><div class="art-card"><h2><a href="/conseils/etat-des-lieux-entree-premier-mois/" style="color:inherit">État des lieux d'entrée&nbsp;: la règle du premier mois</a></h2><p>Un mois. C'est le délai prévu en Flandre pour faire l'état des lieux d'entrée. Un litige sur des dégâts locatifs se gagne ou se perd souvent dès ce moment-là.</p><a class="more" href="/conseils/etat-des-lieux-entree-premier-mois/">Lire l’article</a></div><div class="art-card"><h2><a href="/conseils/garantie-locative-flandre/" style="color:inherit">Garantie locative&nbsp;: 3 mois, deux signatures, un an</a></h2><p>Une garantie locative ne se libère pas toute seule. Il faut deux signatures, ou un jugement. Trois chiffres à connaître pour les baux signés en Flandre depuis 2019.</p><a class="more" href="/conseils/garantie-locative-flandre/">Lire l’article</a></div><div class="art-card"><h2><a href="/conseils/usure-normale-degat-locatif/" style="color:inherit">Usure normale ou dégât locatif&nbsp;?</a></h2><p>La différence peut représenter des centaines d'euros sur la garantie locative. Voici la règle, et huit exemples concrets.</p><a class="more" href="/conseils/usure-normale-degat-locatif/">Lire l’article</a></div><div class="art-card"><h2><a href="/conseils/prix-demande-valeur-venale/" style="color:inherit">Prix demandé ou valeur&nbsp;: ce qu'un expert regarde vraiment</a></h2><p>Le prix demandé pour un bien est un choix du vendeur. Sa valeur, c'est autre chose.</p><a class="more" href="/conseils/prix-demande-valeur-venale/">Lire l’article</a></div></div></section>
 </div>
 </main>
 <footer class="foot"><div class="wrap foot-inner"><span><a class="logo small" href="/">Ck</a> © 2026 Expertise CK · Nijvelsesteenweg 350, 1500 Halle</span><span>Membre KAVEX · Brabant flamand · Bruxelles · Brabant wallon</span></div></footer>
