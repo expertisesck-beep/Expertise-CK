@@ -360,4 +360,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://expertiseck.be/conseils/prix-demande-valeur-venale/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://expertiseck.be/nl/tips/vraagprijs-of-verkoopwaarde/"/>
   </url>
+  <url>
+    <loc>https://expertiseck.be/nl/tips/plaatsbeschrijving-brussel-regels/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expertiseck.be/conseils/etat-des-lieux-bruxelles-regles/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://expertiseck.be/nl/tips/plaatsbeschrijving-brussel-regels/"/>
+  </url>
+  <url>
+    <loc>https://expertiseck.be/conseils/etat-des-lieux-bruxelles-regles/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expertiseck.be/conseils/etat-des-lieux-bruxelles-regles/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://expertiseck.be/nl/tips/plaatsbeschrijving-brussel-regels/"/>
+  </url>
 </urlset>
