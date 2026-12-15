@@ -302,13 +302,13 @@
   </url>
   <url>
     <loc>https://expertiseck.be/nl/tips/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://expertiseck.be/conseils/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://expertiseck.be/nl/tips/"/>
   </url>
   <url>
     <loc>https://expertiseck.be/conseils/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://expertiseck.be/conseils/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://expertiseck.be/nl/tips/"/>
   </url>
@@ -350,13 +350,13 @@
   </url>
   <url>
     <loc>https://expertiseck.be/nl/tips/vraagprijs-of-verkoopwaarde/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://expertiseck.be/conseils/prix-demande-valeur-venale/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://expertiseck.be/nl/tips/vraagprijs-of-verkoopwaarde/"/>
   </url>
   <url>
     <loc>https://expertiseck.be/conseils/prix-demande-valeur-venale/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://expertiseck.be/conseils/prix-demande-valeur-venale/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://expertiseck.be/nl/tips/vraagprijs-of-verkoopwaarde/"/>
   </url>
@@ -455,5 +455,17 @@
     <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://expertiseck.be/etat-des-lieux-ittre/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://expertiseck.be/nl/plaatsbeschrijving-itter/"/>
+  </url>
+  <url>
+    <loc>https://expertiseck.be/nl/tips/schatting-appartement/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://expertiseck.be/nl/tips/schatting-appartement/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expertiseck.be/conseils/estimation-appartement/"/>
+  </url>
+  <url>
+    <loc>https://expertiseck.be/conseils/estimation-appartement/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expertiseck.be/conseils/estimation-appartement/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://expertiseck.be/nl/tips/schatting-appartement/"/>
   </url>
 </urlset>
