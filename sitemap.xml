@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://expertiseck.be/en/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://expertiseck.be/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://expertiseck.be/nl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://expertiseck.be/en/"/>
@@ -122,15 +122,17 @@
   </url>
   <url>
     <loc>https://expertiseck.be/nl/plaatsbeschrijving-brussel/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://expertiseck.be/nl/plaatsbeschrijving-brussel/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://expertiseck.be/etat-des-lieux-bruxelles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expertiseck.be/en/property-inspection-brussels/"/>
   </url>
   <url>
     <loc>https://expertiseck.be/etat-des-lieux-bruxelles/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://expertiseck.be/etat-des-lieux-bruxelles/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://expertiseck.be/nl/plaatsbeschrijving-brussel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expertiseck.be/en/property-inspection-brussels/"/>
   </url>
   <url>
     <loc>https://expertiseck.be/nl/plaatsbeschrijving-tubeke/</loc>
@@ -308,7 +310,7 @@
   </url>
   <url>
     <loc>https://expertiseck.be/conseils/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://expertiseck.be/conseils/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://expertiseck.be/nl/tips/"/>
   </url>
@@ -368,7 +370,7 @@
   </url>
   <url>
     <loc>https://expertiseck.be/conseils/etat-des-lieux-bruxelles-regles/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://expertiseck.be/conseils/etat-des-lieux-bruxelles-regles/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://expertiseck.be/nl/tips/plaatsbeschrijving-brussel-regels/"/>
   </url>
@@ -467,5 +469,12 @@
     <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://expertiseck.be/conseils/estimation-appartement/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://expertiseck.be/nl/tips/schatting-appartement/"/>
+  </url>
+  <url>
+    <loc>https://expertiseck.be/en/property-inspection-brussels/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expertiseck.be/en/property-inspection-brussels/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expertiseck.be/etat-des-lieux-bruxelles/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://expertiseck.be/nl/plaatsbeschrijving-brussel/"/>
   </url>
 </urlset>
